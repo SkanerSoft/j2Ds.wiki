@@ -15,8 +15,6 @@
 <!--// this is body of HTML-doc //-->
 <canvas id="fpsTest" width="400" height="400"></canvas>
 
-<img src="Demo/img/map.png" alt="" id="img" />
-
 <script type="text/javascript">
 // объявление объектов
 var scene= j2ds.scene;
