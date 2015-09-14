@@ -40,7 +40,7 @@ var fpsTest= function () {
  if (input.lClick) {
   for (var n= 0; n<10; n+=1) {
    // Добавляем зеленый прямоугольник
-   var o= scene.addRectNode(input.pos, vec2df(30, 30), 'greeb');
+   var o= scene.addRectNode(input.pos, vec2df(10, 10), 'green');
    // устанавливаем ему скорость смещения
    o.dx= 6-Random(0, 12); o.dy= 6-Random(0, 12);
    // пушим его в массив прямоугольников
@@ -52,6 +52,10 @@ var fpsTest= function () {
 
  // обработка прямоугольников
  for (var i= 0; i < nodesCount; i+=1) {
+  // двигаем прямоугольник в соответствии с его переменными скоростей
+  nodes[i].move(vec2di(nodes[i].dx, nodes[i].dy));
+  // рисуем прямоугольник
+  nodes[i].draw();
   // если нельзя позволить прямоугольнику выйти за пределы сцены
   //if (nodes[i].isCollisionScene().x) nodes[i].dx*= (-1);
   //if (nodes[i].isCollisionScene().y) nodes[i].dy*= (-1);
@@ -64,10 +68,6 @@ var fpsTest= function () {
    // переходим к обработке след. прямоугольника
    continue;
   }
-  // двигаем прямоугольник в соответствии с его переменными скоростей
-  nodes[i].move(vec2di(nodes[i].dx, nodes[i].dy));
-  // рисуем прямоугольник
-  nodes[i].draw();
  } 
  // Выводим количество прямоугольников
  scene.drawText(vec2di(10, 10), 'Прямоугольники: '+ nodesCount);
