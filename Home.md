@@ -9,7 +9,7 @@
 * Языки программирования: JavaScript; 
 * Открытый исходный код: предоставляется; 
 * Достоинства: понятен для новичков, открыт, развивается, быстрый старт; 
-* Разработчики движка: [SkanerSoft](https://youtube.com/SkanerSoft?sub_confirmation=1)
+* Разработчик движка: [SkanerSoft](https://youtube.com/SkanerSoft?sub_confirmation=1)
 
 
 # Особенности:
