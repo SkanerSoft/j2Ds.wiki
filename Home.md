@@ -1,4 +1,4 @@
-**J2ds** - игровой HTML5 2D движок, распространяющийся на условиях [лицензии zlib](https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F_zlib) для HTML5 и Android  / iOS разработки.
+**j2Ds** - игровой HTML5 2D движок, распространяющийся на условиях [лицензии zlib](https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F_zlib) для HTML5 и Android  / iOS разработки.
 
 Для отрисовки 2D графики используется технология HTML5 canvas.
 Начиная с версии 1.2 есть возможность использовать WebGL (эксперментально)
